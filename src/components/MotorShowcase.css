@@ -1,0 +1,65 @@
+.fixed-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    /* Place behind all content */
+    pointer-events: none;
+    /* Let all clicks pass through to content */
+    background-color: var(--root-bg);
+}
+
+.loading-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    z-index: 20;
+}
+
+.loading-text {
+    color: var(--text-primary);
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.loading-text .accent {
+    color: var(--accent-color);
+}
+
+.loading-bar {
+    width: 200px;
+    height: 4px;
+    background: var(--surface-medium);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.loading-fill {
+    height: 100%;
+    background: var(--accent-color);
+    box-shadow: 0 0 10px var(--accent-glow);
+    transition: width 0.1s ease-out;
+}
+
+.motor-canvas {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(5, 5, 5, 0.2) 0%, rgba(5, 5, 5, 0.85) 100%);
+    z-index: 10;
+}
